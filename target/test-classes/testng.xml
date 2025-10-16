@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Skeleton Test">
+    <test name="Regression Testing Skeleton Suite">
+        <classes>
+            <class name="gg.tests.initialTest"/>
+<!--            <class name="gg.tests.Solution"/>-->
+        </classes>
+
+    </test>
+</suite>
