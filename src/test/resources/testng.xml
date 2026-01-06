@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="Skeleton Test">
-    <test name="Regression Testing Skeleton Suite">
+<suite name="UI Tester Selenium Mocha Suite">
+    <test name="Regression Testing">
         <classes>
-            <class name="gg.tests.initialTest"/>
-<!--            <class name="gg.tests.Solution"/>-->
+            <class name="tests.initialTest"/>
+            <class name="tests.Solution"/>
         </classes>
 
     </test>
